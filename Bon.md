@@ -11,3 +11,4 @@
 
 - ~_ Strikethrough Bon_~
 
+# todo list for today
