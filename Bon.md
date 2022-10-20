@@ -3,9 +3,9 @@
 ### Is my name Bon?
 #### was my name Bon?
 
-- _hello my name is Bon_.
+- _italic Bonbon_.
 
-- __hello my name is Bon__.
+- __Bold Bonbon__.
 
 - **_hello_ my name is _Bon_.**
 
