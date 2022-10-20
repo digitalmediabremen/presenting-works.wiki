@@ -9,5 +9,5 @@
 
 - **_hello_ my name is _Bon_.**
 
-- ~_hello my name is Bon_~
+- ~_ Strikethrough Bon_~
 
