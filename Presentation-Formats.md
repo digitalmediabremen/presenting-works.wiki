@@ -1,4 +1,4 @@
-collection of some common presentation formats. this list is more about how or in what context or medium a presentation exists rather then the actual presentations content. for a list about common presentation contents see [Presentation Contents][Presentation-Contents.md]
+collection of some common presentation formats. this list is more about how or in what context or medium a presentation exists rather then the actual presentations content. for a list about common presentation contents see [[Presentation Contents]].
 
 - powerpoint ( or keynote ) presentation
 - lecture performance
