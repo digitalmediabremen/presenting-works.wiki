@@ -1,0 +1,7 @@
+most tools designed for presentations subscribe to the idea of organizing a presentation in a series of slides that contain text, images or videos. the following list contains applications or tools that allow the creation of such slide-based presentations:
+
+- [Microsoft PowerPoint Slide Presentation Software](https://www.microsoft.com/en-us/microsoft-365/powerpoint) #macos #windows
+- [Apple Keynote](https://www.apple.com/keynote/) #macos
+- [Google Slides: Online Slideshow Maker](https://www.google.com/slides/about/) #online
+- [Marp: Markdown Presentation Ecosystem](https://marp.app/)
+- [iA Presenter](https://ia.net/presenter) #macos
