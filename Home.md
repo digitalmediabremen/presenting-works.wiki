@@ -6,4 +6,4 @@ this project is concerned with *presentations* in particular with the presentati
 - [[Presentation Contents]]
 - [[Tools and Applications for Presentations]]
 
-a collection of sketches on [[Questions & Topics]] that may be funneled into individual articles or processed in another way.
+a collection of sketches on [[Questions-&-Topics]] that may be funneled into individual articles or processed in another way.
