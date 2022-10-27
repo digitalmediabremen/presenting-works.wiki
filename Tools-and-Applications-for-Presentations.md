@@ -6,4 +6,4 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 - [Marp: Markdown Presentation Ecosystem](https://marp.app/)
 - [iA Presenter](https://ia.net/presenter) #macos
 - macOS Finder #weird @ref(joachim sauter)
-- [Figma](https://www.figma.com/)
+- [Figma](https://www.figma.com/) #macos #windows
