@@ -22,6 +22,13 @@ is a presentation in video or film format. it is often a concatenation of short 
 
 see [Showreel](https://en.wikipedia.org/wiki/Showreel)
 
+## TED talk 
+
+_`A TED talk is a recorded public-speaking presentation that was originally given at the main TED (technology, entertainment and design) annual event or one of its many satellite events around the world. TED is a nonprofit devoted to spreading ideas, usually in the form of short, powerful talks, often called "TED talks."`_
+- quote from google 
+
+see [TEDtalk](https://www.ted.com/talks)
+
 ---
 
 @todo(add examples as links)
