@@ -1,4 +1,5 @@
 - (20221020) PRESS `ALT`+🔆 TO BRING UP DISPLAY SETTINGS ( on macOS ). you can press `ALT` + *display brightness controll* keys to bring up `System Settings` for `Display`. this is really handy if you are using external displays e.g projectors. there is a related key combo with `ALT` + *volume controll* keys which brings up the `System Settings` for `Sound`.
 - (20221021) DO NOT STAND IN THE PROJECTION RAY. ![photo-of-a-guy-setting-up-a-powerpoint-with-the-word-help-on-his-forehead](./assets/photo-of-a-guy-setting-up-a-powerpoint-with-the-word-help-on-his-forehead.jpg)
-- Check what you have open on your computer before you do presentation
-- Check your nose for goo
+- (20221027) Check what you have open on your computer before you do presentation
+- (20221027) Check your nose for goo
+- (20221028) CLEAN UP YOUR DESKTOP. before you connect your computer to a *public* projector or screen make sure to check your desktop. some people have rather *incriminating* things there. if you are the lazy type ( like me ) there is a 5.00EUR application for macOS called [Desktop Curtain](https://manytricks.com/desktopcurtain) which hides everything on your desktop with a single key combo. PS { same developer also has a nice application for switching resolutions beyond what `System Settings` offers: [Resolutionator](https://manytricks.com/resolutionator/) }
