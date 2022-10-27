@@ -5,3 +5,4 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 - [Google Slides: Online Slideshow Maker](https://www.google.com/slides/about/) #online
 - [Marp: Markdown Presentation Ecosystem](https://marp.app/)
 - [iA Presenter](https://ia.net/presenter) #macos
+- macOS Finder #weird @ref(joachim sauter)
