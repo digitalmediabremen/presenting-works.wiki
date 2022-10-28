@@ -3,6 +3,7 @@ collection of some common presentation formats. this list is more about how or i
 - powerpoint ( or keynote ) presentation
 - lecture performance
 - showreel
+- tech-demo
 
 ## powerpoint presentation
 
