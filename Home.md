@@ -7,3 +7,5 @@ this project is concerned with *presentations* in particular with the presentati
 - [[Tools and Applications for Presentations]]
 
 a collection of sketches on [[Questions and Topics]] that may be funneled into individual articles or processed in another way.
+
+also check out the [[Checklist]] of things you should check in preparation, before and after a presentation.

@@ -1,5 +1,27 @@
 on this page we collect interesting or relevant questions and topics that maybe extrapolated into articles:
 
+### reactions + feedback + anecdotes + reflections
+
+- consider collecting *anecdotes* … good ones and bad ones
+- consider adding feedback + reactions from others
+- consider reflecting on the effect or consequences of a work
+
+### non-information
+
+- appreciate uncomfortable silences
+- consider leaving the stage … for a bit
+- it can be very powerful to leave things open or even end on a question
+
+### stage presence
+
+- what image do you want to convey?
+- assume a postion ( figuratively and physically speaking )
+
+### cultural-bias
+
+- are there *cultural-biases* in the audience that you are talking to?
+- are there *cultural-biases* in the way you present?
+
 ### how to show complex works?
 
 some works are harder to show then others. oftentimes the complexity or length or size of a work needs to be reduced by the presenter quite drastically. 

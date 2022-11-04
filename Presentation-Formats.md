@@ -1,13 +1,15 @@
 collection of some common presentation formats. this list is more about how or in what context or medium a presentation exists rather then the actual presentations content. for a list about common presentation contents see [[Presentation Contents]].
 
-- powerpoint ( or keynote ) presentation
+- powerpoint presentation
 - lecture performance
 - showreel
 - tech-demo
+- TED talk
+- [PechaKucha](https://en.wikipedia.org/wiki/PechaKucha)
 
 ## powerpoint presentation
 
-this is by far the first thing that one thinks about when talking about *presentations*: the classical powerpoint ( or keynote ) presentation. slides with keywords and bullet point list accompanied by images or charts. most people have prepared and held such presentations. 
+powerpoint ( or keynote ) presentation is by far the first thing that one thinks about when talking about *presentations*: the classical powerpoint ( or keynote ) presentation. slides with keywords and bullet point list accompanied by images or charts. most people have prepared and held such presentations. 
 
 a playful variation of the otherwise very *straight forward* format is *powerpoint karaoke*.
 
