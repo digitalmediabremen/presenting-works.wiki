@@ -7,5 +7,6 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 - [iA Presenter](https://ia.net/presenter) #macos
 - macOS Finder #weird @ref(joachim sauter)
 - [Figma](https://www.figma.com/) #macos #windows
+- https://revealjs.com/markdown/ #web #js
 
 @todo(dpp, add hardware)
