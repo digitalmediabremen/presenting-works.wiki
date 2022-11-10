@@ -10,3 +10,7 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 - [revealjs](https://revealjs.com/markdown/) #web #js
 
 @todo(dpp, add hardware)
+
+## hardware
+
+- iPhone as Remote Control for *Keynote* [Verwenden einer Fernbedienung zum Steuern einer Keynote-Präsentation](https://support.apple.com/de-de/guide/keynote-iphone/tan9e9970a4/ios)
