@@ -12,6 +12,7 @@ this checklist ist separated into things that you should check in preparation, r
 
 - [ ] get something to drink ( even if it s *just in case* )?
 - [ ] turn off all notification on mobile phone and laptop
+- [ ] test audio and fullscreen before the presentation
 
 ## after
 
