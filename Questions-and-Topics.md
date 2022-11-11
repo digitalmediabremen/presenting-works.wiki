@@ -44,7 +44,7 @@ some works are harder to show then others. oftentimes the complexity or length o
 
 ### rehearse your presentation
 
-- have you ever tried recording your presentation in audio or video?
+- have you ever tried recording your presentation in audio or video ( before presenting it in public )?
 - have you ever tried writing down the text of your presentation? @ref(iA Presenester)
 
 ### what is the dramaturgy of a work presentation?
@@ -52,20 +52,13 @@ some works are harder to show then others. oftentimes the complexity or length o
 - default: first explain the video and then show the film or demo the work
 - it can also be interesting to do it the other way around
 
-### possible structures of a portfolio presentation
-
-when presenting a portfolio there a different ways of structuring the presentation.
-
-- default: ordered by time ( i.e synchronopse )
-- sorted by categories ( what categories? )
-- leitmotif
-
 ### presenter and audience relation
 
 there is always some sort of interaction between presenter and audience. 
 
-- "who of you has ever installed linux?" should a presenter engage the audience
-- "interrupt me whenever you want" is it *ok* to interrupt the flow of the presentation
+- "who of you has ever installed linux?" should a presenter engage the audience?
+- "interrupt me whenever you want" is it *ok* to interrupt the flow of the presentation? the presenter can also choose to interrupt the presentation actively.
+- "Q&A ... any questions?" it s quite common to hear this question at the end of presentation. it s a good gesture. however, if someone *really* wants to engage with the audience or even wants to disolve the *presenter / audience* relation it might requires extra steps or effort. e.g who do you involve people who are not *very* confident to talk in public? e.g facilitate a workshop-style.
 
 ### anatomy of a presentation
 
@@ -76,4 +69,33 @@ there is always some sort of interaction between presenter and audience.
 - end phase
     - resume ( what have learned today? )
     - follow up and contact
+
+@note(somewhat related to [[possible structures of a portfolio presentation]])
+
+### possible structures of a portfolio presentation
+
+when presenting a portfolio there a different ways of structuring the presentation.
+
+- synchronopsis ( i.e ordered by time ) ( default )
+- sorted by categories ( what categories? )
+- topic ( e.g emphasis a topic that connects works )
+- leitmotif
+
+### impromptu speaking vs pre-written texts
+
+- pros (+) and cons (-) of pre-written texts
+     - (+) measure time before the presentation
+     - (+) can be precise
+     - (-) sometimes perceived as stiff
+     - (-) can be too dense
+- #sidenote if you choose to do impromptu speaking it can be helpful to put an estimated intermediate time onto some slide ( in the presenter notes )
+
+### physicality of presentation
+
+- every presenter has a body. do you stand? sit? walk? crouch?
+- what about bringing and using props or prototypes or artifacts in general? ( ironically this might even include *live* software-based sketches or simulations )
+
+### work with your voice
+
+- e.g [Smarter leben: Charismatische Stimme: Wie kling ich überzeugend?](https://open.spotify.com/episode/3g5PnqOCsR0GMg0ybOT47X?si=2c52b79ad9c34f46) ( german language )
 
