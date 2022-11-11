@@ -67,3 +67,13 @@ there is always some sort of interaction between presenter and audience.
 - "who of you has ever installed linux?" should a presenter engage the audience
 - "interrupt me whenever you want" is it *ok* to interrupt the flow of the presentation
 
+### anatomy of a presentation
+
+- introduction phase
+    - table of contents ( “today i will talk about” )
+    - something funny or odd to lighten or break or change the atmosphere
+- main phase
+- end phase
+    - resume ( what have learned today? )
+    - follow up and contact
+
