@@ -112,5 +112,17 @@ The Korean interpretation is
 </tbody>
 </table>
 
+#### Japan
 
 <img width="400" src="https://user-images.githubusercontent.com/4967860/202414890-0d8924cc-b2ae-4f7e-8962-83a597a87be6.png"/>
+
+Kishotenketsu Story Structure--the height of the bumps leading to the twist can change per story.
+
+The Japanese interpretation of it is:
+
+- __kiku (起句)__ is 'ki (起)': introduction, where 起 can mean rouse, wake up, get up
+- __shōku (承句)__ is 'sho (承)': development, where 承 can also mean acquiesce, hear, listen to, be informed, receive
+- __tenku (転句)__ is 'ten (転)': twist, where 転 can mean revolve, turn around, change
+- __kekku (結句)__ is 'ketsu (結)': Conclusion, though 結 can also mean result; consequence; outcome; effect; or coming to fruition; bearing fruit
+
+
