@@ -1,3 +1,5 @@
+## what is cultural-bias?
+
 ## Cultural-bias should be considered? 
 * If it should how it should be considered?
 
