@@ -9,6 +9,6 @@
 
 ## cultural-bias to Audiences
 
-## Is it possible to escape from the cultural bias?
+## Is it possible to escape(get rid of?) from the cultural bias?
 
 * use bias as tactic
