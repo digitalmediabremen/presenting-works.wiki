@@ -144,6 +144,6 @@ In the structure of narrative and [yonkoma](https://en.wikipedia.org/wiki/Yonkom
 
 Chiastic structure, or chiastic pattern, is a [literary technique](https://en.wikipedia.org/wiki/Literary_technique) in [narrative motifs](https://en.wikipedia.org/wiki/Motif_(narrative)) and other textual passages. An example of chiastic structure would be two ideas, A and B, together with variants A' and B', being presented as A,B,B',A'. Chiastic structures that involve more components are sometimes called "ring structures", "ring compositions", or, in cases of very ambitious [chiasmus](https://en.wikipedia.org/wiki/Chiasmus), "onion-ring compositions". These may be regarded as chiasmus scaled up from words and clauses to larger segments of text.
 
-<div style="background-color:white;">
+<div style="background:red;">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Chiastic.svg/240px-Chiastic.svg.png" style="background-color:white;"/>
 </div>
