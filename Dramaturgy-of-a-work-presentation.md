@@ -109,36 +109,6 @@ The Korean interpretation is
 <p><strong>Gyeol</strong></p>
 <p>Every year, farewell tears add to the blue waves.</p></td>
 </tr>
-<tr class="even">
-<td><p><strong>황조가</strong></p>
-<p>고구려 유리왕</p>
-<p><strong>起句</strong></p>
-<p>翩翩黃鳥</p>
-<p>펄펄 나는 저 꾀꼬리</p>
-<p><strong>承句</strong></p>
-<p>雌雄相依</p>
-<p>암수 서로 정답구나.</p>
-<p><strong>轉句</strong></p>
-<p>念我之獨</p>
-<p>외로워라 이 내 몸은</p>
-<p><strong>結句</strong></p>
-<p>誰其與歸</p>
-<p>뉘와 함께 돌아갈고.</p></td>
-<td><p><strong>Hwangjo</strong> (Yellow Tide)</p>
-<p>By King Yuri of Goryeo</p>
-<p><strong>Gi</strong></p>
-<p>Fluttering Yellow Birds</p>
-<p><strong>Seung</strong></p>
-<p>male and female depend on each other</p>
-<p><strong>Jeon</strong></p>
-<p>Lonesome self</p>
-<p><strong>Gyeol</strong></p>
-<p>Who will go home with me?</p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 
