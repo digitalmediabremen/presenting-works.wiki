@@ -28,3 +28,7 @@ The story structure is as follows:
 2. The body/expository section - narration of the tale, setting up the characters and the events, defining the conflict, with storyteller singing, dancing, shouting and inviting the audience to join. The storyteller uses a language full of images and symbolism.
 3. The conclusive formula - closure of the story and the moral.[2]
 4. The central driver of the story is memory.
+
+### Kishōtenketsu
+
+![image](https://user-images.githubusercontent.com/4967860/202414890-0d8924cc-b2ae-4f7e-8962-83a597a87be6.png)
