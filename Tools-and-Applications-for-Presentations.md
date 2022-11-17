@@ -30,3 +30,4 @@ a list of tools + applications that were not intended for presentations in the f
 - [VPT8](https://www.nervousvision.com/VPT8documentation/)
 - [Mosaic](https://github.com/flathub/org.d3cod3.Mosaic)
 - [Fugio](https://github.com/bigfug/Fugio)
+- [Qlab](https://qlab.app/)
