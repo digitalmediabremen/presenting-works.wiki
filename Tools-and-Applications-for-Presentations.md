@@ -22,10 +22,11 @@ a list of tools + applications that were not intended for presentations in the f
 - [Resolume](https://resolume.com/) media server and VJ software 
 - [Open Broadcast Server (OBS)](https://obsproject.com/)
 - [Millumin](https://www.millumin.com/)
-- [Isadora](https://troikatronix.com/) node-based programming media server
 - [Processing.org](https://processing.org/)
 - [Touchdesigner](https://derivative.ca/) @milton(add presentation patch)
 - [MadMapper](https://madmapper.com/) in combination with [Modul8](https://www.garagecube.com/modul8/)
 - [PocketVJ](https://pocketvj.com/) media server on Raspberry PI
+- [Isadora](https://troikatronix.com/) node-based programming media server
 - [VPT8](https://www.nervousvision.com/VPT8documentation/)
 - [Mosaic](https://github.com/flathub/org.d3cod3.Mosaic)
+- [Fugio](https://github.com/bigfug/Fugio)
