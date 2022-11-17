@@ -16,7 +16,7 @@ The structure is:
 1. Tell riddles to test the audience.
 2. Audience becomes a chorus and comments on the story.
 
-Usually there is a ritual ending.[ref]{{Cite web|url=https://www.stabroeknews.com/2009/08/16/sunday/arts-on-sunday/the-african-story-telling-tradition-in-the-caribbean/|title = The African story-telling tradition in the Caribbean|date = 16 August 2009}}</ref>
+Usually there is a ritual ending.[The African story-telling tradition in the Caribbean | date = 16 August 2009](https://www.stabroeknews.com/2009/08/16/sunday/arts-on-sunday/the-african-story-telling-tradition-in-the-caribbean/)
 
 ### Griot
 
