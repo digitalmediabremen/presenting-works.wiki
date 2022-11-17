@@ -31,4 +31,4 @@ The story structure is as follows:
 
 ### Kishōtenketsu
 
-![image](https://user-images.githubusercontent.com/4967860/202414890-0d8924cc-b2ae-4f7e-8962-83a597a87be6.png)
+<img width="400" src="https://user-images.githubusercontent.com/4967860/202414890-0d8924cc-b2ae-4f7e-8962-83a597a87be6.png"/>
