@@ -65,7 +65,82 @@ gate.</p>
 </tbody>
 </table>
 
+#### Korea
 
+The Korean interpretation is
+
+- __기__: raising issues and introducing characters
+
+- __승__: the beginning of the action (But not to solve a problem, necessarily more for self realization)
+
+- __전__: a change in direction or reversal
+
+- __결__: the thing to be concluded and any lessons gained through the process or results.
+
+<table>
+<thead>
+<tr class="header">
+<th><p>Original Korean</p></th>
+<th><p>English Translation</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p><strong>정지상의 송인(送人)</strong></p>
+<p><strong>기구</strong></p>
+<p>雨歇長堤草色多</p>
+<p>비 갠 긴 강둑에 풀빛 파릇한데,</p>
+<p><strong>승구</strong></p>
+<p>送君南浦動悲歌</p>
+<p>남포에서 임 보내며 구슬픈 노래 부르네.</p>
+<p><strong>전구</strong></p>
+<p>大同江水何時盡</p>
+<p>대동강의 물은 언제 마르리오?</p>
+<p><strong>결구</strong></p>
+<p>別淚年年添綠波</p>
+<p>이별 눈물이 해마다 푸른 물결에 보태지네.</p></td>
+<td><p>Escort by Jeong Ji Sang</p>
+<p><strong>Gi</strong></p>
+<p>Multicolored green grass on the banks of a long river.</p>
+<p><strong>Seung</strong></p>
+<p>He's singing a sad song in Nampo.</p>
+<p><strong>Jeon</strong></p>
+<p>When is the water of Daedong dry?</p>
+<p><strong>Gyeol</strong></p>
+<p>Every year, farewell tears add to the blue waves.</p></td>
+</tr>
+<tr class="even">
+<td><p><strong>황조가</strong></p>
+<p>고구려 유리왕</p>
+<p><strong>起句</strong></p>
+<p>翩翩黃鳥</p>
+<p>펄펄 나는 저 꾀꼬리</p>
+<p><strong>承句</strong></p>
+<p>雌雄相依</p>
+<p>암수 서로 정답구나.</p>
+<p><strong>轉句</strong></p>
+<p>念我之獨</p>
+<p>외로워라 이 내 몸은</p>
+<p><strong>結句</strong></p>
+<p>誰其與歸</p>
+<p>뉘와 함께 돌아갈고.</p></td>
+<td><p><strong>Hwangjo</strong> (Yellow Tide)</p>
+<p>By King Yuri of Goryeo</p>
+<p><strong>Gi</strong></p>
+<p>Fluttering Yellow Birds</p>
+<p><strong>Seung</strong></p>
+<p>male and female depend on each other</p>
+<p><strong>Jeon</strong></p>
+<p>Lonesome self</p>
+<p><strong>Gyeol</strong></p>
+<p>Who will go home with me?</p></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
 
 
 <img width="400" src="https://user-images.githubusercontent.com/4967860/202414890-0d8924cc-b2ae-4f7e-8962-83a597a87be6.png"/>
