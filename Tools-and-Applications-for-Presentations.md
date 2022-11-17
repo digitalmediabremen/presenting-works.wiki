@@ -17,7 +17,7 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 
 ## non-presentation tools + applications
 
-a list of tools + applications that were intended for presentations in the first place but can be *mis-used* for presentations:
+a list of tools + applications that were not intended for presentations in the first place but can be *mis-used* for presentations:
 
 - [Resolume](https://resolume.com/) media server and VJ software 
 - [Open Broadcast Server (OBS)](https://obsproject.com/)
