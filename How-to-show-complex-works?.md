@@ -1,6 +1,7 @@
 # How to show complex works?
 
-## visually complex work
+## physically complex work
+
 
 ## conceptually complex work
 
