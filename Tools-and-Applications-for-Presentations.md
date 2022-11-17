@@ -14,3 +14,14 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 ## hardware
 
 - iPhone as Remote Control for *Keynote* [Verwenden einer Fernbedienung zum Steuern einer Keynote-Präsentation](https://support.apple.com/de-de/guide/keynote-iphone/tan9e9970a4/ios)
+
+## non-presentation tools + applications
+
+a list of tools + applications that were intended for presentations in the first place but can be *mis-used* for presentations:
+
+- [Resolume](https://resolume.com/) media server and VJ software 
+- [Open Broadcast Server (OBS)](https://obsproject.com/)
+- [Millumin](https://www.millumin.com/)
+- [Isadora](https://troikatronix.com/) node-based programming media server
+- [Processing.org](https://processing.org/)
+- [Touchdesigner](https://derivative.ca/) @milton(add presentation patch)
