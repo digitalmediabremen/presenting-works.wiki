@@ -26,4 +26,4 @@ a list of tools + applications that were not intended for presentations in the f
 - [Processing.org](https://processing.org/)
 - [Touchdesigner](https://derivative.ca/) @milton(add presentation patch)
 - [MadMapper](https://madmapper.com/) in combination with [Modul8](https://www.garagecube.com/modul8/)
-- [PocketVJ](https://pocketvj.com/)
+- [PocketVJ](https://pocketvj.com/) media server on Raspberry PI
