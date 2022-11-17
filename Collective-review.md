@@ -12,11 +12,11 @@
 
 
 ## Impromptu speaking vs pre-written texts
-###Impromptu 
+Impromptu 
 1. Gives flexibility to improvise/divert
 2. 
 
-###Pre-written 
+Pre-written 
 1. Helps remember stuff you would normally forget
 2. Helps if you bomb
 
