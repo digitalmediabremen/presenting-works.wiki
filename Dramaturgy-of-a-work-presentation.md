@@ -139,3 +139,9 @@ The same pattern is used to arrange arguments:[[1]](https://en.wikipedia.org/wik
 - Twist (ten): Traveling by car saves time, but you don't get much impression of the local beauty. Walking makes it a lot easier to appreciate nature close up.
 - Conclusion (ketsu): Although photocopying is easier, copying by hand is sometimes better, because the information stays in your memory longer and can be used later.
 In the structure of narrative and [yonkoma](https://en.wikipedia.org/wiki/Yonkoma) [manga](https://en.wikipedia.org/wiki/Manga), and even for [document](https://en.wikipedia.org/wiki/Document), [dissertation](https://en.wikipedia.org/wiki/Dissertation), and [music](https://en.wikipedia.org/wiki/Music). The style in kishōtenketsu applies to sentence or sentences, and even [clause](https://en.wikipedia.org/wiki/Clause) to [chapter](https://en.wikipedia.org/wiki/Chapter_(books)) as well since it gives a structure from introduction to conclusion.
+
+### Chiastic structure
+
+Chiastic structure, or chiastic pattern, is a [literary technique](https://en.wikipedia.org/wiki/Literary_technique) in [narrative motifs](https://en.wikipedia.org/wiki/Motif_(narrative)) and other textual passages. An example of chiastic structure would be two ideas, A and B, together with variants A' and B', being presented as A,B,B',A'. Chiastic structures that involve more components are sometimes called "ring structures", "ring compositions", or, in cases of very ambitious [chiasmus](https://en.wikipedia.org/wiki/Chiasmus), "onion-ring compositions". These may be regarded as chiasmus scaled up from words and clauses to larger segments of text.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Chiastic.svg/240px-Chiastic.svg.png)
