@@ -1,7 +1,7 @@
-### How to show complex works?
+# How to show complex works?
 
 ## visually complex work
 
 ## conceptually complex work
 
-# different steps of explanation
+### different steps of explanation
