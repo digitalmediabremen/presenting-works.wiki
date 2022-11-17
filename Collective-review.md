@@ -16,7 +16,6 @@
 ## Impromptu speaking vs pre-written texts
 Impromptu 
 1. Gives flexibility to improvise/divert
-2. Space to make errors
 
 Pre-written 
 1. Helps remember stuff you would normally forget
