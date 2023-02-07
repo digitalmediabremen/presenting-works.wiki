@@ -8,6 +8,7 @@ this checklist ist separated into things that you should check in preparation, r
     - [ ] lighting :: what is the lighting situation like? 
     - [ ] network :: do you need internet? do you need specific ports? what network infrastructure is available?
 - [ ] *rehearse* presentation at least once and record yourself ( with audio and/or video )
+- [ ] when presenting volatile artifacts ( e.g electronic, digital, or mechanical ) make sure to pre-record a back-up video in case the artifacts fails to work
 
 ## before
 
