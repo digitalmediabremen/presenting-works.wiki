@@ -2,10 +2,10 @@ in art+design context presentations are ( or have become ) a pillar of the pract
 
 this project is concerned with *presentations* in particular with the presentation of *works*. it is looking at other artists’ and designers’ presentations, discuss current forms of presentations as well as methods, tools and formats of how to present.
 
-- [[Presentation Formats]]
-- [[Presentation Contents]]
-- [[Tools and Applications for Presentations]]
+- [[Presentation-Formats]]
+- [[Presentation-Contents]]
+- [[Tools-and-Applications-for-Presentations]]
 
-a collection of sketches on [[Questions and Topics]] that may be funneled into individual articles or processed in another way.
+a collection of sketches on [[Questions-and-Topics]] that may be funneled into individual articles or processed in another way.
 
 also check out the [[Checklist]] of things you should check in preparation, before and after a presentation.

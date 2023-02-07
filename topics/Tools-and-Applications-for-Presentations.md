@@ -14,6 +14,7 @@ most tools designed for presentations subscribe to the idea of organizing a pres
 ## hardware
 
 - iPhone as Remote Control for *Keynote* [Verwenden einer Fernbedienung zum Steuern einer Keynote-Präsentation](https://support.apple.com/de-de/guide/keynote-iphone/tan9e9970a4/ios)
+- Raspberry Pi ( as presentation host e.g with [Marp CLI](https://github.com/marp-team/marp-cli) )
 
 ## non-presentation tools + applications
 
